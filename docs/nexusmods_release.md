@@ -1,24 +1,28 @@
-﻿Category: Gameplay
+Category: Gameplay
 Categories suggested by others: QOL
 Mod name: Wall-B-Gone
-Current version: 0.1.0-alpha.1
+Current version: 0.1.0-beta.1
 Brief overview:
-Adds a hotkey (X) that allows the player to quickly dismantle player-built walls via the existing dismantle action, returning the original building materials. Implemented as a RE_Kenshi plugin. Designed as a lightweight quality-of-life mod focused on faster base management. Alpha release.
+Adds a hotkey that allows the player to quickly dismantle player-built walls via the existing dismantle action, returning the original build. materials. Implemented as a RE_Kenshi plugin. Includes in-game plugin settings with enable/disable and hotkey rebind/reset. Designed as a lightweight quality-of-life mod focused on faster base management.
 
 Detailed description:
-This mod adds a hotkey (X) that triggers the existing dismantle action for player-built walls, allowing faster dismantling during base building without repeatedly clicking the UI button.
+This mod adds a configurable dismantle hotkey that triggers the existing dismantle action for player-built walls, allowing faster dismantling during base building without repeatedly clicking the UI button.
 The mod does not change vanilla mechanics - it uses the same dismantle logic and returns the original building materials.
 Implemented as a RE_Kenshi plugin.
+The hotkey and plugin toggle can be configured in the Wall-B-Gone plugin settings tab.
 
 Install
+- Ensure RE_Kenshi is installed and enabled.
 - Download and extract.
 - Copy the `Wall-B-Gone` folder into your Kenshi `mods` directory.
 - Enable the mod in the Kenshi launcher.
-- Ensure RE_Kenshi is installed and enabled.
 
 How to Use
 - Select a player-built wall in-game.
-- Press `X` to dismantle it using the vanilla dismantle action.
+- Press your configured hotkey (default `X`) to dismantle it using the vanilla dismantle action.
+- Open the Wall-B-Gone plugin settings tab to:
+  - Enable/disable the mod.
+  - Rebind/reset the dismantle hotkey.
 
 Uninstall
 - Disable the mod in the Kenshi launcher.
@@ -29,6 +33,9 @@ Current Features:
 - Uses vanilla dismantle behavior
 - Materials are refunded as usual
 - No balance or content changes
+- In-game plugin settings tab
+- Enable/disable toggle
+- Hotkey rebind/reset with persistence in `mod-config.json`
 
 Compatibility
 - Tested with 100 other mods. May conflict with mods that change input bindings or dismantle behavior.
@@ -39,17 +46,17 @@ Troubleshooting
 - Confirm you are targeting a player-built wall (NPC structures are not supported).
 - If the hotkey does nothing, check for conflicts with other mods that change input bindings.
 
-Limitations (Alpha)
+Limitations
 - Walls only
-- Hotkey is not configurable yet
 - No confirmation prompt
+- 
 
 Planned Features
-- Configurable keybind
 - Optional confirmation toggle
 - Support for additional structure types
 
 Changelog
+- 0.1.0-beta.1: Added in-game plugin settings tab, enable/disable toggle, configurable hotkey rebind/reset with persistence.
 - 0.1.0-alpha.1: Initial alpha release.
 
 Credits
