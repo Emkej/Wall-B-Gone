@@ -73,3 +73,6 @@ Tested with
 - Kenshi 1.0.65
 - RE_Kenshi 0.3.0
 - Windows 11
+
+My other mod:
+Auto-Pause on Load - Auto-pauses Kenshi right after a save finishes loading
