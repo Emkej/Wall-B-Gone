@@ -1,8 +1,7 @@
-# Package-only script for Wall-B-Gone mod.
-
+# Local wrapper: delegates to shared scripts submodule.
 param(
     [string]$ModName = "",
-    [string]$KenshiPath = "H:\SteamLibrary\steamapps\common\Kenshi",
+    [string]$KenshiPath = "",
     [string]$SourceModPath = "",
     [string]$DllName = "",
     [string]$ModFileName = "",
@@ -13,98 +12,27 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+$ScriptDir = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $PSCommandPath }
+$RepoDir = if ($ScriptDir) { Split-Path -Parent $ScriptDir } else { (Get-Location).Path }
+$env:KENSHI_REPO_DIR = $RepoDir
+$SharedRoot = Join-Path $RepoDir "tools\build-scripts"
+$SharedScript = Join-Path $SharedRoot "package.ps1"
 
-$ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$RepoDir = Split-Path -Parent $ScriptDir
-$LoadEnv = Join-Path $ScriptDir "load-env.ps1"
-if (Test-Path $LoadEnv) {
-    . $LoadEnv -RepoDir $RepoDir
-}
-
-if (-not $PSBoundParameters.ContainsKey("KenshiPath") -and $env:KENSHI_PATH) {
-    $KenshiPath = $env:KENSHI_PATH
-}
-if (-not $ModName) {
-    if ($env:KENSHI_MOD_NAME) {
-        $ModName = $env:KENSHI_MOD_NAME
-    } else {
-        $ModName = Split-Path -Leaf $RepoDir
-    }
-}
-if (-not $DllName) {
-    if ($env:KENSHI_DLL_NAME) {
-        $DllName = $env:KENSHI_DLL_NAME
-    } else {
-        $DllName = "$ModName.dll"
-    }
-}
-if (-not $ModFileName) {
-    if ($env:KENSHI_MOD_FILE_NAME) {
-        $ModFileName = $env:KENSHI_MOD_FILE_NAME
-    } else {
-        $ModFileName = "$ModName.mod"
-    }
-}
-if (-not $ConfigFileName -and $env:KENSHI_CONFIG_FILE_NAME) {
-    $ConfigFileName = $env:KENSHI_CONFIG_FILE_NAME
-}
-
-$VersionFile = Join-Path $RepoDir "VERSION"
-
-$PackageSourcePath = $SourceModPath
-if (-not $PackageSourcePath) {
-    $PackageSourcePath = Join-Path $KenshiPath "mods\$ModName"
-}
-
-if (-not (Test-Path $PackageSourcePath)) {
-    Write-Host "ERROR: Mod folder not found: $PackageSourcePath" -ForegroundColor Red
+if (-not (Test-Path $SharedScript)) {
+    Write-Host "ERROR: Shared script not found: $SharedScript" -ForegroundColor Red
+    Write-Host "Run: git submodule update --init --recursive" -ForegroundColor Yellow
     exit 1
 }
 
-$RequiredFiles = @(
-    $DllName,
-    $ConfigFileName,
-    $ModFileName
-)
-
-foreach ($f in $RequiredFiles) {
-    $p = Join-Path $PackageSourcePath $f
-    if (-not (Test-Path $p)) {
-        Write-Host "ERROR: Missing required file in package source: $p" -ForegroundColor Red
-        exit 1
-    }
+$LoadEnvScript = Join-Path $SharedRoot "load-env.ps1"
+if (Test-Path $LoadEnvScript) {
+    . $LoadEnvScript -RepoDir $RepoDir
 }
 
-if (-not $OutDir) {
-    $OutDir = Join-Path $RepoDir "dist"
+$Forward = @{}
+foreach ($k in @('ModName','KenshiPath','SourceModPath','DllName','ModFileName','ConfigFileName','OutDir','ZipName','Version')) {
+    if ($PSBoundParameters.ContainsKey($k)) { $Forward[$k] = (Get-Variable -Name $k -ValueOnly) }
 }
 
-if (-not (Test-Path $OutDir)) {
-    New-Item -ItemType Directory -Path $OutDir -Force | Out-Null
-}
-
-if (-not $Version) {
-    if (Test-Path $VersionFile) {
-        $Version = (Get-Content -Path $VersionFile | Select-Object -First 1).Trim()
-    }
-}
-
-if (-not $ZipName) {
-    if ($Version) {
-        $ZipName = "$ModName-$Version.zip"
-    } else {
-        $ZipName = "$ModName-alpha.zip"
-    }
-}
-
-$ZipPath = Join-Path $OutDir $ZipName
-if (Test-Path $ZipPath) {
-    Remove-Item -Path $ZipPath -Force
-}
-
-Write-Host "Packaging: $PackageSourcePath" -ForegroundColor Yellow
-Write-Host "Output:    $ZipPath" -ForegroundColor Gray
-
-Compress-Archive -Path $PackageSourcePath -DestinationPath $ZipPath
-
-Write-Host "Package created: $ZipPath" -ForegroundColor Green
+& $SharedScript @Forward
+exit $LASTEXITCODE
