@@ -1,11 +1,7 @@
-Wall-B-Gone
-
-Version: 0.1.0-beta.1
-
 Wall-B-Gone adds a configurable hotkey to quickly dismantle player-built walls using Kenshi's existing dismantle action. Materials are refunded as usual (vanilla behavior).
 
 Requirements
-- RE_Kenshi
+- RE_Kenshi: https://www.nexusmods.com/kenshi/mods/847
 
 How to Use
 - Select a player-built wall
@@ -27,8 +23,14 @@ Troubleshooting
 - Confirm target is a player-built wall
 - If the hotkey does nothing, check keybind conflicts
 
+Version: 0.1.0-beta.1
+
 Status
 Updated for 0.1.0-beta.1.
+
+My other mod
+Wall-B-Gone - Adds a hotkey that allows the player to quickly dismantle player-built walls
+https://steamcommunity.com/sharedfiles/filedetails/?id=3665666467
 
 Support / Full Patch Notes
 For updates, full changelog, bug reports, and support, use the Nexus page:
