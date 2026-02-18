@@ -76,3 +76,4 @@ Tested with
 
 My other mod:
 Auto-Pause on Load - Auto-pauses Kenshi right after a save finishes loading
+Job-B-Gone - Adds an in-game above the squad UI so you can quickly remove queued jobs for one member, selected members, a whole squad, or all player squads.
