@@ -1,15 +1,16 @@
 Category: Gameplay
 Categories suggested by others: QOL
 Mod name: Wall-B-Gone
-Current version: 0.1.0-beta.1
+Current version: 0.1.0-beta.2
 Brief overview:
-Adds a hotkey that allows the player to quickly dismantle player-built walls via the existing dismantle action, returning the original build. materials. Implemented as a RE_Kenshi plugin. Includes in-game plugin settings with enable/disable and hotkey rebind/reset. Designed as a lightweight quality-of-life mod focused on faster base management.
+Adds a hotkey that allows the player to quickly dismantle player-built walls and sleeping bags via the existing dismantle action, returning the original build materials. Implemented as a RE_Kenshi plugin. Includes in-game plugin settings. Designed as a lightweight quality-of-life mod focused on faster base management.
 
 Detailed description:
-This mod adds a configurable dismantle hotkey that triggers the existing dismantle action for player-built walls, allowing faster dismantling during base building without repeatedly clicking the UI button.
+This mod adds a configurable dismantle hotkey that triggers the existing dismantle action for player-built walls and sleeping bags, allowing faster dismantling during base building without repeatedly clicking the UI button.
 The mod does not change vanilla mechanics - it uses the same dismantle logic and returns the original building materials.
 Implemented as a RE_Kenshi plugin.
-The hotkey and plugin toggle can be configured in the Wall-B-Gone plugin settings tab.
+Sleeping bags are protected while occupied (if someone is sleeping in them, dismantle is blocked).
+The hotkey and plugin toggles can be configured in the Wall-B-Gone plugin settings tab.
 
 Install
 - Ensure RE_Kenshi is installed and enabled.
@@ -18,10 +19,13 @@ Install
 - Enable the mod in the Kenshi launcher.
 
 How to Use
-- Select a player-built wall in-game.
+- Select a supported target in-game:
+  - Player-built wall
+  - Sleeping bag 
 - Press your configured hotkey (default `X`) to dismantle it using the vanilla dismantle action.
 - Open the Wall-B-Gone plugin settings tab to:
   - Enable/disable the mod.
+  - Enable/disable sleeping bag dismantle.
   - Rebind/reset the dismantle hotkey.
 
 Uninstall
@@ -30,11 +34,14 @@ Uninstall
 
 Current Features:
 - Hotkey to dismantle player-built walls
+- Hotkey to dismantle sleeping bags 
+- Occupied sleeping bags are never dismantled
 - Uses vanilla dismantle behavior
 - Materials are refunded as usual
 - No balance or content changes
 - In-game plugin settings tab
 - Enable/disable toggle
+- Sleeping bag dismantle toggle
 - Hotkey rebind/reset with persistence in `mod-config.json`
 
 Compatibility
@@ -43,11 +50,12 @@ Compatibility
 
 Troubleshooting
 - Ensure RE_Kenshi is installed and enabled.
-- Confirm you are targeting a player-built wall (NPC structures are not supported).
+- Confirm you are targeting a supported structure (player-built wall or sleeping bag).
+- If a sleeping bag does not dismantle, check if someone is currently sleeping in it.
 - If the hotkey does nothing, check for conflicts with other mods that change input bindings.
 
 Limitations
-- Walls only
+- Only supported structures can be dismantled via hotkey (walls + sleeping bags)
 - No confirmation prompt
 - 
 
@@ -56,6 +64,7 @@ Planned Features
 - Support for additional structure types
 
 Changelog
+- 0.1.0-beta.2: Added sleeping bag dismantle support, occupied sleeping bag protection, and sleeping-bag dismantle toggle in plugin settings.
 - 0.1.0-beta.1: Added in-game plugin settings tab, enable/disable toggle, configurable hotkey rebind/reset with persistence.
 - 0.1.0-alpha.1: Initial alpha release.
 
