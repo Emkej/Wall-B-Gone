@@ -1,9 +1,9 @@
 Wall-B-Gone adds a configurable hotkey to quickly dismantle player-built walls and sleeping bags using Kenshi's existing dismantle action. Materials are refunded as usual (vanilla behavior).
 
-Requirements
-- RE_Kenshi: https://www.nexusmods.com/kenshi/mods/847
+[h3]Requirements[/h3]
+- [url=https://www.nexusmods.com/kenshi/mods/847]RE_Kenshi[/url]
 
-How to Use
+[h3]How to Use[/h3]
 - Select a supported structure:
   - Player-built wall
   - Sleeping bag variants (standard, medical sleeping bag, advanced medical sleeping bag)
@@ -13,16 +13,16 @@ How to Use
   - Enable/disable sleeping bag dismantle
   - Rebind/reset the hotkey
 
-Compatibility
+[h3]Compatibility[/h3]
 - Designed to be lightweight and compatible with most mods
 - May conflict with mods that alter input handling or dismantle behavior
 
-Limitations
+[h3]Limitations[/h3]
 - Supports player-built walls and sleeping bags only
 - Occupied sleeping bags are protected (cannot be dismantled while someone is sleeping)
 - No confirmation prompt before dismantle
 
-Troubleshooting
+[h3]Troubleshooting[/h3]
 - Confirm RE_Kenshi is installed and enabled
 - Confirm target is a supported structure (wall or sleeping bag)
 - If a sleeping bag does not dismantle, check whether someone is currently sleeping in it
@@ -30,13 +30,11 @@ Troubleshooting
 
 Version: 0.1.0-beta.2
 
-Status
-Updated for 0.1.0-beta.2.
+[h3]My other mods[/h3]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3672200050]Job-B-Gone[/url] - Adds a collapsible in-game panel above the squad UI that lets you quickly remove queued jobs for one member, selected members, a whole squad, or all player squads
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3665984953]Auto-Pause on Load[/url] - Auto-Pause on Load automatically pauses Kenshi after a save finishes loading, giving you time to review your squad and situation before the game resumes
 
-My other mod
-Wall-B-Gone - Adds a hotkey that allows the player to quickly dismantle player-built walls
-https://steamcommunity.com/sharedfiles/filedetails/?id=3665666467
 
-Support / full patch notes
+[h3]Support / full patch notes[/h3]
 For updates, full changelog, bug reports, and support, use the Nexus page:
-https://www.nexusmods.com/kenshi/mods/1863
+[url=https://www.nexusmods.com/kenshi/mods/1863]Wall-B-Gone on Nexus Mods[/url]
