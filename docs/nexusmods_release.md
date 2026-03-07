@@ -87,3 +87,4 @@ My other mods:
 Auto-Pause on Load - Auto-pauses Kenshi right after a save finishes loading
 Job-B-Gone - Adds an in-game above the squad UI so you can quickly remove queued jobs for one member, selected members, a whole squad, or all player squads.
 Loot-Scoot-Execute - Adds an Execute action for downed enemies in the right-click context flow
+Vital Sense - Highlights downed characters with state text/icons and shows configurable bounty symbol markers for downed and live bounty targets while ALT is held.

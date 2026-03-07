@@ -34,6 +34,7 @@ Version: 0.1.0-beta.2
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3672200050]Job-B-Gone[/url] - Adds a collapsible in-game panel above the squad UI that lets you quickly remove queued jobs for one member, selected members, a whole squad, or all player squads
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3665984953]Auto-Pause on Load[/url] - Auto-Pause on Load automatically pauses Kenshi after a save finishes loading, giving you time to review your squad and situation before the game resumes
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3675700748]Loot-Scoot-Execute[/url] - Adds an Execute action for downed enemies in the right-click context flow
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3678097690]Vital Sense[/url] - Highlights downed characters with state text/icons and shows configurable bounty symbol markers for downed and live bounty targets while ALT is held.
 
 
 [h3]Support / full patch notes[/h3]
