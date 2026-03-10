@@ -12,6 +12,7 @@ Wall-B-Gone adds a configurable hotkey to quickly dismantle player-built walls a
   - Enable/disable the mod
   - Enable/disable sleeping bag dismantle
   - Rebind/reset the hotkey
+- If Emkejs-Mod-Core is installed, the same supported settings can also appear in Emkejs Mod Hub; otherwise the native plugin settings tab remains available
 
 [h3]Compatibility[/h3]
 - Designed to be lightweight and compatible with most mods

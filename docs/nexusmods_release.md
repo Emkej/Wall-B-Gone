@@ -11,6 +11,7 @@ The mod does not change vanilla mechanics - it uses the same dismantle logic and
 Implemented as a RE_Kenshi plugin.
 Sleeping bags are protected while occupied (if someone is sleeping in them, dismantle is blocked).
 The hotkey and plugin toggles can be configured in the Wall-B-Gone plugin settings tab.
+If Emkejs-Mod-Core is installed, supported settings can also appear in Emkejs Mod Hub; otherwise the native plugin settings tab remains available.
 
 Install
 - Ensure RE_Kenshi is installed and enabled.
@@ -27,6 +28,7 @@ How to Use
   - Enable/disable the mod.
   - Enable/disable sleeping bag dismantle.
   - Rebind/reset the dismantle hotkey.
+- If Emkejs-Mod-Core is installed, you can change the same supported settings through Emkejs Mod Hub.
 
 Uninstall
 - Disable the mod in the Kenshi launcher.
@@ -57,7 +59,6 @@ Troubleshooting
 Limitations
 - Only supported structures can be dismantled via hotkey (walls + sleeping bags)
 - No confirmation prompt
-- 
 
 Planned Features
 - Optional confirmation toggle
@@ -75,6 +76,10 @@ Credits
 Support
 - Please report issues and feedback in the Nexus comments for this mod.
 
+Support the developer
+If you enjoy my mods and would like to support development:
+https://ko-fi.com/emkej
+
 Requirements
 - RE_Kenshi
 
@@ -83,7 +88,7 @@ Tested with
 - RE_Kenshi 0.3.0
 - Windows 11
 
-My other mods:
+My other mods
 Auto-Pause on Load - Auto-pauses Kenshi right after a save finishes loading
 Job-B-Gone - Adds an in-game above the squad UI so you can quickly remove queued jobs for one member, selected members, a whole squad, or all player squads.
 Loot-Scoot-Execute - Adds an Execute action for downed enemies in the right-click context flow
