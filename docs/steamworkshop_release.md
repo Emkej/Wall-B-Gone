@@ -12,6 +12,7 @@ Wall-B-Gone adds a configurable hotkey to quickly dismantle player-built walls a
   - Enable/disable the mod
   - Enable/disable sleeping bag dismantle
   - Rebind/reset the hotkey
+  - Add optional Ctrl / Shift / Alt requirements for combo hotkeys
 - If Emkejs-Mod-Core is installed, the same supported settings can also appear in Emkejs Mod Hub; otherwise the native plugin settings tab remains available
 
 [h3]Compatibility[/h3]
@@ -27,7 +28,7 @@ Wall-B-Gone adds a configurable hotkey to quickly dismantle player-built walls a
 - Confirm RE_Kenshi is installed and enabled
 - Confirm target is a supported structure (wall or sleeping bag)
 - If a sleeping bag does not dismantle, check whether someone is currently sleeping in it
-- If the hotkey does nothing, check keybind conflicts
+- If the hotkey does nothing, check keybind conflicts and the configured modifier requirements
 
 Version: 0.1.0-beta.2
 
